@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+    <title>Mario Jump</title>
+</head>
+<body>
+    <div id="start-screen" class="overlay">
+        <h1>Mario Jump</h1>
+        <button id="start-btn">Iniciar</button>
+    </div>
+
+    <div id="game-over-screen" class="overlay" style="display: none;">
+        <h1>Game Over</h1>
+        <p>Sua pontuação: <span id="final-score">0</span></p>
+        <button id="restart-btn">Jogar Novamente</button>
+    </div>
+
+    <div class="score">Pontuação: <span id="score">0</span></div>
+
+    <div class="game-board">
+        <img src="./img/clouds.png" alt="clouds" class="clouds">
+        <img src="./img/mario.gif" alt="mario" class="mario">
+        <img src="./img/pipe.png" alt="pipe" class="pipe">
+    </div>
+</body>
+</html>
